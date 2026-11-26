@@ -1093,9 +1093,6 @@ setLanguage(languageFromUrl());
 if(/^#pourquoi-(en|fr|ja)$/.test(window.location.hash)){
   requestAnimationFrame(()=>document.getElementById("pourquoi")?.scrollIntoView());
 }
-const _kamiRules=document.getElementById("rules"), _kamiAid=document.getElementById("aid");
-if(_kamiRules)_kamiRules.addEventListener("click",()=>trackDownload("rules"));
-if(_kamiAid)_kamiAid.addEventListener("click",()=>trackDownload("aid"));
 
 // V20 — mobile menu
 const menuToggle=document.querySelector('.menu-toggle');
@@ -1133,18 +1130,6 @@ document.querySelectorAll('.gallery-item').forEach(item=>item.addEventListener('
 if(galleryClose)galleryClose.addEventListener('click',()=>galleryDialog.close());
 if(galleryDialog)galleryDialog.addEventListener('click',e=>{if(e.target===galleryDialog)galleryDialog.close()});
 
-</script><script>
-// V23 — lightweight anonymous statistics (CounterAPI; no cookies).
-const KAMI_STATS_NS="chroniqludiq-cloud.github.io";
-function kamiStat(action,key){
-  const u=`https://counterapi.com/api/${encodeURIComponent(KAMI_STATS_NS)}/${encodeURIComponent(action)}/${encodeURIComponent(key)}?trackOnly=true`;
-  try{fetch(u,{mode:"no-cors",keepalive:true,cache:"no-store"}).catch(()=>{});}catch(e){}
-}
-kamiStat("kami-view","home");
-function trackDownload(kind){
-  const lang=document.documentElement.lang||"en";
-  kamiStat(kind==="rules"?"kami-rules":"kami-aid",lang);
-}
 </script>
 <script>
 // Prototype V4 : la première carte pédagogique utilise la fenêtre agrandie déjà présente.
