@@ -1,0 +1,14 @@
+/* Isolated footer styles; retain this site's background, colours and typeface. */
+footer.kami-legal-footer { text-align: center; padding: 3rem 5vw 2.5rem; line-height: 1.6; }
+.kami-legal-footer #legal-statement { margin: 0; font-size: 1rem; }
+.kami-legal-footer .kami-legal-copyright { margin: .65rem 0 0; font-size: .875rem; opacity: .78; }
+.kami-legal-footer hr { max-width: 66rem; height: 1px; margin: 1.75rem auto 1.6rem; border: 0; background: currentColor; opacity: .25; }
+footer.kami-legal-footer .legal-links { position: static; z-index: auto; top: auto; width: auto; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .25rem; font: inherit; font-size: .9375rem; color: inherit; text-shadow: none; }
+.kami-legal-footer .legal-links a,
+.kami-legal-footer .legal-links a:visited { color: inherit; text-decoration: none; }
+.kami-legal-footer .legal-links a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.kami-legal-footer .legal-links a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+@media(max-width:480px) {
+  footer.kami-legal-footer { padding: 2.5rem 1rem 2rem; }
+  .kami-legal-footer hr { margin: 1.5rem auto; }
+}
