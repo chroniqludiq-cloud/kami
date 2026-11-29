@@ -443,6 +443,10 @@ body{background:linear-gradient(180deg,#edf4ec 0%,#f7faf5 48%,#e8f0e6 100%);}
 .site-nav .links{display:flex;align-items:center;gap:18px}
 .site-nav .links a{margin:0;color:inherit;text-decoration:none;font:14px Arial,sans-serif;letter-spacing:.04em;white-space:nowrap}
 .site-nav .links a:hover{color:#172d20}
+.site-nav .links a.nav-try{color:var(--forest);background:var(--mist);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-weight:600;text-shadow:none}
+.site-nav .links a.nav-try:hover{color:var(--forest-dark);background:#dfeade}
+.site-nav .links a.nav-try:focus-visible{outline:3px solid var(--forest);outline-offset:3px}
+@media(min-width:981px){.site-nav .links{flex-wrap:wrap;justify-content:flex-end;min-width:0;row-gap:10px}}
 .menu-toggle{display:none;border:0;background:rgba(248,251,245,.82);width:44px;height:44px;border-radius:50%;align-items:center;justify-content:center;flex-direction:column;gap:5px;box-shadow:0 4px 20px rgba(42,70,48,.14);cursor:pointer}
 .menu-toggle span{display:block;width:20px;height:1.6px;background:#35533b;transition:.25s ease}
 body.menu-open{overflow:hidden}
@@ -893,6 +897,7 @@ footer{background:linear-gradient(160deg,#314a36,#263f2d)}
 <div class="links" id="site-menu">
 <a data-i18n="nav_game" href="#jeu"></a>
 <a data-i18n="nav_how" href="#jouer"></a>
+<a class="nav-try" data-i18n="nav_try" href="https://play.kamicardgame.com" target="_blank" rel="noopener noreferrer">Essayer Kami</a>
 <a data-i18n="nav_keys" href="#niveaux"></a>
 <a data-i18n="nav_downloads" href="#telechargements"></a>
 <a data-i18n="nav_why" href="#pourquoi"></a>
@@ -1067,6 +1072,9 @@ Object.assign(I18N.ja,{"nav_why":"なぜKami？","why_kicker":"ゲームに込�
 Object.assign(I18N.fr,{"nav_contact":"Contact","contact_kicker":"PRENONS CONTACT","contact_title":"Une question sur Kami ?","contact_body":"Une question sur le jeu, une remarque sur les règles ou simplement l’envie d’échanger autour de Kami ? Vous pouvez m’écrire directement."});
 Object.assign(I18N.en,{"nav_contact":"Contact","contact_kicker":"GET IN TOUCH","contact_title":"A question about Kami?","contact_body":"Have a question about the game, feedback on the rules, or simply want to talk about Kami? Feel free to email me."});
 Object.assign(I18N.ja,{"nav_contact":"お問い合わせ","contact_kicker":"お問い合わせ","contact_title":"Kamiについてのご質問は？","contact_body":"ルールについてのご意見やご質問、またはKamiに関するお問い合わせがありましたら、メールでお気軽にご連絡ください。"});
+Object.assign(I18N.fr,{nav_try:"Essayer Kami"});
+Object.assign(I18N.en,{nav_try:"Try Kami"});
+Object.assign(I18N.ja,{nav_try:"Kamiを体験する"});
 const DOCS={"en":["documents/Kami_V6_EN_Regles_Completes_Final.pdf","documents/Kami_V6_EN_Aides_de_Jeu_Final.pdf"],"fr":["documents/Kami_V6_FR_Regles_Completes_Final.pdf","documents/Kami_V6_FR_Aides_de_Jeu_Final.pdf"],"ja":["documents/Kami_V6_JA_Regles_Completes.pdf","documents/Kami_V6_JA_Aides_de_Jeu.pdf"]};
 function setLanguage(lang){
   const t=I18N[lang];
