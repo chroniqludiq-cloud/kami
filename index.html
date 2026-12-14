@@ -1163,7 +1163,7 @@ if(galleryDialog)galleryDialog.addEventListener('click',e=>{if(e.target===galler
   if(!button||!modal||!full||!caption) return;
   button.addEventListener('click',function(){
     const lang=document.documentElement.lang||'en';
-    const text=(I18N[lang]&&I18N[lang].s1p)||I18N.en.s1p;
+    const text=Array.from(button.querySelector('.step-copy').childNodes, node=>node.textContent).join(lang==='ja'?'':' ');
     full.src=button.querySelector('img').src;
     full.alt=text;
     caption.textContent=text;
